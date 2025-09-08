@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Cat Slideshow</string>
+    <string name="cat_image_desc">Random cat picture</string>
+</resources>
